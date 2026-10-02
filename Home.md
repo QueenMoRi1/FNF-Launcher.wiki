@@ -14,6 +14,9 @@ This wiki covers everything it can do, how to make it yours, and how to fix it w
 - **[Editing Games](Editing-Games)**: renaming, picking the right `.exe`, custom icons, GameBanana pages.
 - **[Collections](Collections)**: exporting your library as a list and installing a friend's list.
 - **[Music & Jukebox](Music-and-Jukebox)**: how the instrumental radio works.
+- **[Chart Viewer](Chart-Viewer)** 💿: play any song in full and watch its chart, with PS3-style trippy visuals.
+- **[Leaderboard](Leaderboard)** 🏆: your mods ranked by total score, read from their own save files.
+- **[Achievements](Achievements)** ⭐: 26 to unlock, including a secret one for every easter egg, with your choice of unlock sound.
 - **[Steam & Game Mode](Steam-and-Game-Mode)**: the Steam shortcut, custom artwork, and playing from Game Mode.
 
 ## Extras

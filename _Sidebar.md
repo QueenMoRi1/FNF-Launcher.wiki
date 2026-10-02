@@ -10,6 +10,9 @@
 - [Editing Games](Editing-Games)
 - [Collections](Collections)
 - [Music & Jukebox](Music-and-Jukebox)
+- [Chart Viewer](Chart-Viewer) 💿
+- [Leaderboard](Leaderboard) 🏆
+- [Achievements](Achievements) ⭐
 - [Steam & Game Mode](Steam-and-Game-Mode)
 
 **Extras**

@@ -14,6 +14,9 @@
 | Path | What |
 |---|---|
 | `library.json` | Your library and settings. See below. |
+| `achievements.json` | Your unlocked achievements, and the unlock sound you picked |
+| `achievement_sounds/` | The Xbox 360 / PS3 unlock sounds, once downloaded |
+| `blades/` | The Xbox 360 skin's background, once downloaded |
 | `logs/<game>.log` | Each game's output from its last launch. **Look here first when a game won't start.** |
 | `gb_art/` | Cached GameBanana art and thumbnails. Safe to delete. |
 | `icons/` | Icons pulled from `.exe` files. Safe to delete. |

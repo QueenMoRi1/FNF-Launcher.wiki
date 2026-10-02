@@ -11,6 +11,9 @@ Every controller works: Xbox, PlayStation, Switch Pro, Steam Deck and ROG Ally b
 | Friends page | F3 | Start / Menu |
 | Downloads | F4 | R3 (click the right stick) |
 | Rescan the games folder | F5 | X |
+| [Chart viewer](Chart-Viewer) | F6 | L3 (click the left stick) |
+| [Leaderboard](Leaderboard) | F7 | Start, then LEADERBOARD |
+| [Achievements](Achievements) | F8 | Start, then ACHIEVEMENTS |
 | Settings | Esc | B |
 | Pause / play music | Space | Select / View |
 | Previous / next song | Q / W | LB / RB |

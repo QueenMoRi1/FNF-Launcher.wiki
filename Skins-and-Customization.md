@@ -18,6 +18,9 @@ FNF's Freeplay menu: a vertical list in the bold Alphabet font. The background i
 ### Steam
 Steam Big Picture / Steam Deck style: a blurred hero banner of the mod's art, a row of capsules, a green **PLAY** button, a clock, and Steam's own UI sounds, loaded from your Steam install. Navigate with ← →.
 
+### Xbox 360
+The 2005 Xbox 360 "Blades" dashboard: stacked blades on the left, a glossy white games list with the green highlight bar, and the mod's art in a white frame. The background is the real Blades wallpaper. The first time you pick this skin, it's downloaded from the [Internet Archive](https://archive.org/details/xbox-blades) and cached in `blades/` in the launcher's data folder. Until then you see a plain green gradient. It's Microsoft's artwork, so it isn't included in the launcher itself. Navigate with ↑ ↓.
+
 Popups, settings and the jukebox restyle themselves to match the skin.
 
 ---
